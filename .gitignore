@@ -179,3 +179,9 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Datasets
+*.csv
+
+# Large saved model (regenerate by running Week 2)
+final_salary_predictor_rf.pkl
