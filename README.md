@@ -4,7 +4,7 @@ End-to-end salary prediction project built in a 4-member team during a 1-month i
 
 ## Project Breakdown
 - **Week 1 (Preprocessing):** Data importing, cleaning, and preprocessing on the [India Tech Job Market 2026 (23K Records)](https://www.kaggle.com/datasets/shree0910/india-tech-job-market-2026-23k-records) dataset from Kaggle.
-- **Week 2 (Modeling`):** Model training, comparison, selection, and exporting the trained model artifact.
+- **Week 2 (Modeling):** Model training, comparison, selection, and exporting the trained model artifact.
 - **Week 3 (UI):** UI implementation integrated with the saved model and the cleaned feature-columns `.pkl` file (1 KB) for interactive predictions.
 
 ## Setup & Notes
